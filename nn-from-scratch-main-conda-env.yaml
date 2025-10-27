@@ -1,0 +1,16 @@
+# Main conda environment for
+name: nn-from-scratch-main-conda-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy<2
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pandas
+  - tqdm
+  - pip:
+      - torch

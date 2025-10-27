@@ -1,0 +1,15 @@
+# Separate conda env for notebooks that run tensorflow to compare against the from scratch network
+name: nn-from-scratch-tensorflow-comparison-conda-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - tensorflow
+      - scikit-learn
+      - matplotlib
+      - matplotlib-inline
+      - seaborn
+      - pandas
